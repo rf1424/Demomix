@@ -175,8 +175,7 @@ Example parameter set: Frosted glass
 **Order-independent transparency:** Right now the raytraced model does not support multiple overlapping glass objects, and ignores additional glass intersections after the first glass object hit. More bounces would improve accuracy, but the difference might not be noticeable to a human eye. 
 
 **Alternatives to SDF-based raymarching:** Using a Bounding Volume Hierarchy instead of SDFs would allow us to import and raytrace arbitrary 3D models in the scene. 
-Rendering a backface depth buffer
-Instead of raymarching, I saw an approach with a backface depth buffer being used in surface shaders. It uses the backface texture to approximate the thickness of the object, which is helpful for refracting in and out the object.
+Also, instead of raymarching, I saw an approach with a backface depth buffer being used in surface shaders. It uses the backface texture to approximate the thickness of the object, which is helpful for refracting in and out the object.
 
 ### Resources
 
